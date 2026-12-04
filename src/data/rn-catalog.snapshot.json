@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796273769405,
+  "updatedAt": 1796363670108,
   "tags": {
     "0.67-stable": "0.67.5",
     "0.66-stable": "0.66.5",
@@ -22,10 +22,15 @@
     "0.83-stable": "0.83.10",
     "0.86-stable": "0.86.3",
     "latest": "0.88.1",
-    "next": "0.89.0-rc.4",
-    "nightly": "0.90.0-nightly-20261202-056e7ee25"
+    "nightly": "0.90.0-nightly-20261204-82ae0577d",
+    "next": "0.89.0-rc.5"
   },
   "versions": [
+    {
+      "version": "0.89.0-rc.5",
+      "releasedAt": "2026-12-03T13:31:36Z",
+      "prerelease": true
+    },
     {
       "version": "0.89.0-rc.4",
       "releasedAt": "2026-12-01T01:04:54Z",
@@ -639,7 +644,6 @@
     },
     {
       "version": "0.81.0-rc.5",
-      "releasedAt": "2025-08-06T10:21:11Z",
       "prerelease": true,
       "blogUrl": "https://reactnative.dev/blog/2025/08/12/react-native-0.81",
       "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2025-08-12-react-native-0.81.mdx"
