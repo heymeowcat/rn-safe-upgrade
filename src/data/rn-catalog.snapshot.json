@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796566916380,
+  "updatedAt": 1796662541445,
   "tags": {
     "0.67-stable": "0.67.5",
     "0.66-stable": "0.66.5",
@@ -21,9 +21,9 @@
     "0.81-stable": "0.81.6",
     "0.83-stable": "0.83.10",
     "0.86-stable": "0.86.3",
-    "latest": "0.88.1",
+    "latest": "0.88.2",
     "next": "0.89.0-rc.5",
-    "nightly": "0.90.0-nightly-20261206-40cead470"
+    "nightly": "0.90.0-nightly-20261207-a04d9cc4c"
   },
   "versions": [
     {
@@ -55,6 +55,17 @@
       "version": "0.89.0-rc.0",
       "releasedAt": "2026-11-04T13:13:49Z",
       "prerelease": true
+    },
+    {
+      "version": "0.88.2",
+      "releasedAt": "2026-12-07T16:29:30Z",
+      "prerelease": false,
+      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx",
+      "blogHeadline": "React Native 0.88 - Web-Based Event Dispatching, Variable Fonts, SceneDelegate, no breaking changes",
+      "reactPeer": "^19.3.0",
+      "typesPeer": "^19.1.1",
+      "nodeEngine": "^22.13.0 || ^24.3.0 || >= 26.0.0"
     },
     {
       "version": "0.88.1",
@@ -496,11 +507,7 @@
       "releasedAt": "2025-12-10T20:07:19Z",
       "prerelease": false,
       "blogUrl": "https://reactnative.dev/blog/2025/12/10/react-native-0.83",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2025-12-10-react-native-0.83.mdx",
-      "blogHeadline": "React Native 0.83 - React 19.2, New DevTools features, no breaking changes",
-      "reactPeer": "^19.2.0",
-      "typesPeer": "^19.1.1",
-      "nodeEngine": ">= 20.19.4"
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2025-12-10-react-native-0.83.mdx"
     },
     {
       "version": "0.83.0-rc.5",
@@ -637,7 +644,6 @@
     },
     {
       "version": "0.81.0",
-      "releasedAt": "2025-08-12T14:47:04Z",
       "prerelease": false,
       "blogUrl": "https://reactnative.dev/blog/2025/08/12/react-native-0.81",
       "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2025-08-12-react-native-0.81.mdx"
