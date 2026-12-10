@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796842477850,
+  "updatedAt": 1796935764444,
   "tags": {
     "0.67-stable": "0.67.5",
     "0.66-stable": "0.66.5",
@@ -22,8 +22,8 @@
     "0.83-stable": "0.83.10",
     "0.86-stable": "0.86.3",
     "next": "0.89.0-rc.5",
-    "latest": "0.89.0",
-    "nightly": "0.90.0-nightly-20261208-b2d55a604"
+    "nightly": "0.90.0-nightly-20261210-94234a4e9",
+    "latest": "0.89.0"
   },
   "versions": [
     {
