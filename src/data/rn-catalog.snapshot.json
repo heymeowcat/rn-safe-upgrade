@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798200547982,
+  "updatedAt": 1798371904081,
   "tags": {
     "0.67-stable": "0.67.5",
     "0.66-stable": "0.66.5",
@@ -23,7 +23,7 @@
     "0.86-stable": "0.86.3",
     "next": "0.89.0-rc.5",
     "latest": "0.89.1",
-    "nightly": "0.90.0-nightly-20261225-4c9d398ad"
+    "nightly": "0.90.0-nightly-20261227-487484e8c"
   },
   "versions": [
     {
@@ -94,8 +94,8 @@
       "version": "0.88.2",
       "releasedAt": "2026-12-07T16:29:30Z",
       "prerelease": false,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx",
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx",
       "blogHeadline": "React Native 0.88 - Web-Based Event Dispatching, Variable Fonts, SceneDelegate, no breaking changes",
       "reactPeer": "^19.3.0",
       "typesPeer": "^19.1.1",
@@ -105,8 +105,8 @@
       "version": "0.88.1",
       "releasedAt": "2026-10-27T17:39:23Z",
       "prerelease": false,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx",
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx",
       "blogHeadline": "React Native 0.88 - Web-Based Event Dispatching, Variable Fonts, SceneDelegate, no breaking changes",
       "reactPeer": "^19.3.0",
       "typesPeer": "^19.1.1",
@@ -116,8 +116,8 @@
       "version": "0.88.0",
       "releasedAt": "2026-10-15T22:37:17Z",
       "prerelease": false,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx",
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx",
       "blogHeadline": "React Native 0.88 - Web-Based Event Dispatching, Variable Fonts, SceneDelegate, no breaking changes",
       "reactPeer": "^19.3.0",
       "typesPeer": "^19.1.1",
@@ -127,43 +127,43 @@
       "version": "0.88.0-rc.6",
       "releasedAt": "2026-10-27T17:42:15Z",
       "prerelease": true,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx"
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx"
     },
     {
       "version": "0.88.0-rc.4",
       "releasedAt": "2026-10-07T08:09:50Z",
       "prerelease": true,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx"
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx"
     },
     {
       "version": "0.88.0-rc.3",
       "releasedAt": "2026-09-28T13:34:05Z",
       "prerelease": true,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx"
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx"
     },
     {
       "version": "0.88.0-rc.2",
       "releasedAt": "2026-09-22T08:52:19Z",
       "prerelease": true,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx"
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx"
     },
     {
       "version": "0.88.0-rc.1",
       "releasedAt": "2026-09-16T09:35:40Z",
       "prerelease": true,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx"
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx"
     },
     {
       "version": "0.88.0-rc.0",
       "releasedAt": "2026-09-08T17:26:59Z",
       "prerelease": true,
-      "blogUrl": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-19-react-native-0.88.mdx"
+      "blogUrl": "https://reactnative.dev/blog/2026/10/16/react-native-0.88",
+      "blogRawUrl": "https://raw.githubusercontent.com/react/react-native-website/main/website/blog/2026-10-16-react-native-0.88.mdx"
     },
     {
       "version": "0.87.1",
